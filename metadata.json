@@ -1,0 +1,6 @@
+{
+  "name": "LapTopHub",
+  "description": "Sri Lankan laptop e-commerce storefront with side-by-side comparison, Cash on Delivery checkout, admin operations dashboard, and delivery partner portal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,55 @@
+@import "tailwindcss";
+@import "./tokens.css";
+
+@theme {
+  --color-primary: #2563EB;
+  --color-on-primary: #FFFFFF;
+  --color-primary-hover: #1D4ED8;
+  --color-primary-tint: #EFF6FF;
+  --color-on-primary-tint: #1D4ED8;
+
+  --color-navy: #0F172A;
+  --color-on-navy: #FFFFFF;
+  --color-navy-subtle: #1E293B;
+  --color-on-navy-subtle: #F8FAFC;
+
+  --color-background: #F8FAFC;
+  --color-on-background: #0F172A;
+  --color-surface: #FFFFFF;
+  --color-on-surface: #0F172A;
+  --color-surface-subtle: #F1F5F9;
+  --color-on-surface-subtle: #0F172A;
+
+  --color-muted: #475569;
+  --color-border: #CBD5E1;
+  --color-border-subtle: #E2E8F0;
+
+  --color-success: #16A34A;
+  --color-success-text: #166534;
+  --color-success-bg: #DCFCE7;
+  --color-on-success-bg: #166534;
+
+  --color-warning-text: #92400E;
+  --color-warning-bg: #FFFBEB;
+  --color-on-warning-bg: #92400E;
+
+  --color-error: #DC2626;
+  --color-on-error: #FFFFFF;
+  --color-error-bg: #FEF2F2;
+  --color-on-error-bg: #991B1B;
+
+  --font-sans: var(--font-sans);
+  --font-mono: var(--font-mono);
+}
+
+@layer base {
+  body {
+    font-family: var(--font-sans);
+    background-color: var(--color-background);
+    color: var(--color-on-background);
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
